@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jeniaermak5-glitch.github.io/yarygina/sitemap.xml
+Sitemap: https://jeniaermak5-glitch.github.io/sitemap.xml
